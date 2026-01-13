@@ -1,4 +1,4 @@
-# 🎮 Game Tugas Akhir – **Resepsionis Hotel**
+# 🎮 Game Tugas Akhir – **Sleeping Java**
 
 ## 📌 Deskripsi Proyek
 
